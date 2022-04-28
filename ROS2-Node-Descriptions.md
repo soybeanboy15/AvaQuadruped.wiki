@@ -14,13 +14,13 @@ Publishers
 Subscribers
 * ava_command
 
-### **ava_motion: **
+### **ava_motion:**
 The ava_motion node computes the inverse kinematics from the pose and leg position to find the angles for each motor within the legs. The angles are then published through the joint_states topic for use with rviz as well as the motor drives on the JetsonNano in AVA.
 
 Publishers
-*joint_states
+* joint_states
 
 Subscribers
-*ava_leg_position
-*ava_pose
-*ava_info
+* ava_leg_position
+* ava_pose
+* ava_info
