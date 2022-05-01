@@ -12,15 +12,15 @@ I also learned many things from the work done by the SpotMicroAi community here:
 
 https://spotmicroai.readthedocs.io/en/latest/
 
-# To Do List # 
-- [x] Assemble EVE 
+# To Do List AVA v2 # 
+- [x] Assemble AVA
 - [ ] Upload STL files for 3D printing
 - [x] Complete inverse kinematics of model
 - [x] Teleoperate using bluetooth controller
-- [x] Get EVE to walk
+- [x] Get AVA to walk
 - [x] Implement different gaits (walk, creep, run)
-- [ ] Dynamic walking using reinforcement learning and closed loop control
-- [ ] Implement computer vision and machine learning
+- [ ] Dynamic walking using IMU reinforcement learning and closed loop control
+- [ ] Implement computer vision
 - [x] Implement behaviours through motion routines and neopixel LED
 - [ ] Implement in ROS 2
 - [ ] Implement SLAM using lidar
