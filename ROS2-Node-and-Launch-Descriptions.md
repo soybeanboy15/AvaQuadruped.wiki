@@ -1,5 +1,5 @@
 # Overview
-AVA is built upon ROS2 nodes across two systems communicating on the same ROS domain ID. The first system is a windows or linux machine (remote) which generally is going to be used to compute localization, path planning, for teleoperation and to display sensor and simulation information. The second system is the Jetson Nano onboard the AVA (local). This will be used as the main motion control, processing kinematics and gait cycles and interfacing motor drivers and sensors/lidar. The remote nodes are in the hq branch and the local nodes are within the main branch.
+AVA is built upon ROS2 nodes across two systems communicating on the same ROS domain ID. The first system is a windows or linux machine (remote) which generally is going to be used to compute localization, path planning, for teleoperation and to display sensor and simulation information. The second system is the Jetson Nano onboard the AVA (local). This will be used as the main motion control, processing kinematics and gait cycles and interfacing motor drivers and sensors/lidar. The remote nodes are in the hq branch and the local nodes are within the main branch. Currently the nodes developed are only for kinematic motion and sensor visualization, additional features coming soon!
 
 
 
