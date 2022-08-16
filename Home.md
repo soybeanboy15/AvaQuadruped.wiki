@@ -22,6 +22,6 @@ https://spotmicroai.readthedocs.io/en/latest/
 - [ ] Dynamic walking using IMU reinforcement learning and closed loop control
 - [ ] Implement computer vision
 - [x] Implement behaviours through motion routines and neopixel LED
-- [ ] Implement in ROS 2
+- [x] Implement in ROS 2
 - [ ] Implement SLAM using lidar
 - [ ] Upload code, bill of materials and assembly instructions
